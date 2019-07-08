@@ -1,16 +1,14 @@
 ******# # # # # Welcome to the Ir-Panasonic-mqtt-esp8266 wiki!******
 ***
-
-
 # AC Pompa di Calore Ir-Panasonic-mqtt-esp8266
-Controlla il tuo condizionatore Panasonic con  mqtt e esp8266
+Controlla il tuo condizionatore panasonic con  mqtt e esp8266
 
 
 <img src="https://github.com/riddik14/Ir-Panasonic-mqtt-esp8266/blob/master/Immagine.png">
 -
 -
 -
-Se il progetto ti è piaciuto clicca <a href="https://www.paypal.me/DomenicoCeccarelli">qui</a> per offrirmi un caffè
+Se il pregetto ti è piaciuto clicca <a href="https://www.paypal.me/DomenicoCeccarelli">qui</a> per offrirmi un caffè
 -
 -
 -
@@ -23,7 +21,8 @@ librerie usate
 <a href="https://github.com/knolleary/pubsubclient">libreria mqtt</a>
 -
 -
-basato su questo progetto<a href="https://community.home-assistant.io/t/enhanced-version-of-mqtt-hvac-climate-platform-with-proper-history-chart/75304"> qui per la parte hassio</a>
+basato su questi progetti<a href="https://community.home-assistant.io/t/enhanced-version-of-mqtt-hvac-climate-platform-with-proper-history-chart/75304"> qui per la parte hassio</a> e <a href="https://github.com/smartHomeHub/SmartIR"> qui per smartir</a>
+-
 -
 -
 -
@@ -83,17 +82,7 @@ topic_mqtt: ha/ac_panasonic
 
 playload:
 
-ONcold
-OFFcold
 
-ONhot
-OFFhot
-
-ONdry
-OFFdry
-
-ONauto
-OFFauto
 
 in alternativa per cambiare modalita e temperatura è possibile via mqtt inviando al topic ha/ac_panasonic il seguente playload:
 -
@@ -110,7 +99,10 @@ in alternativa per cambiare modalita e temperatura è possibile via mqtt inviand
 
 Configurazione hassio
 
-copiare i file dentro my_mqtt.zip in \config\custom_components della cartella configurazione di hassio
+copiare la cartella smartir dentro hassio_custom_component.zip nella cartella custom_component di hassio o home assistant
+config|
+              custom_component|
+                               smartir
 
 aggiungere nel configuration.yaml il contenuto del file conf home assistant hassio
 
